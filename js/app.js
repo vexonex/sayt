@@ -5,7 +5,8 @@ if (input === null || isNaN(input) || input.trim() === "" || input <= 0) {
     window.location.href ="eror.html"
 }
 else if (input >= 18) {
-    alert("xush kelibsiz")
+    alert("xush kelibsiz");
+    window.location.href = "welcome.html";
 }
 
 else {
